@@ -65,6 +65,7 @@ Runnable examples live under [`language/erlang/examples`](language/erlang/exampl
 | [event-sink](language/erlang/examples/event-sink) | This example uses the Erlang Core sink composition to fan out lifecycle and tool events and filter the tool-only stream. |
 | [hitl](language/erlang/examples/hitl) | This example demonstrates a write tool that requires human approval: |
 | [identity-policy](language/erlang/examples/identity-policy) | This example binds a trusted principal to policy decisions and rejects missing, inactive, role-mismatched, and tenant-mismatched actions. |
+| [kelivela](language/erlang/examples/kelivela) | This example uses the Erlang Core `kelivela` adapter to write and read a UTF-8 file, execute a command, and expose the five `fs.*` tools. |
 | [live-model](language/erlang/examples/live-model) | This example connects the Erlang Core to an OpenAI-compatible endpoint through `praxo_openai_compatible` and registers one low-risk `get_time(zone)` tool. The model may only call `get_time`; every other tool call is denied by policy. |
 | [mcp](language/erlang/examples/mcp) | This example uses a caller-owned in-process transport with the Erlang MCP client. It covers initialize, `tools/list`, and `tools/call` without a server process. |
 | [provider-fallback](language/erlang/examples/provider-fallback) | This example calls a fallback only after the primary fails and preserves the primary failure when both fail. |
