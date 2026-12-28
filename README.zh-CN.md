@@ -14,7 +14,7 @@ PRAXO-CORE（praxo-core、praxocore）是一个可嵌入、MIT 许可的 Agent �
 | 当前源码版本 | `0.25.0` |
 | 注册表发布 | 已发布 |
 | 发布状态 | published 0.24.0 on Hex; source tag erlang/v0.25.0 |
-| 规范源码标签 | [`erlang/v0.25.0`](https://github.com/axisvela/praxo-core/tree/erlang/v0.25.0) |
+| 规范源码标签 | `erlang/v0.25.0`（暂存，尚未创建） |
 | 层级 | Core |
 | 契约 | `SPEC_VERSION` `0.4.0` |
 | 文档 | [中文文档](https://axisvela.github.io/praxo-core/zh-CN/languages/erlang/) / [English](https://axisvela.github.io/praxo-core/languages/erlang/) |
